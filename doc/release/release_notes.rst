@@ -14,6 +14,7 @@ Release Notes
         configured through a symbolic link could not run its tests once the
         link targeted another location. Test collection still uses the
         resolved path, as introduced in version 0.5.2.
+        Thanks :github_user:`TManhente`!
 
 .. release:: 1.6.1
     :date: 2026-09-28

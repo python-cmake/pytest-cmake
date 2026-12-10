@@ -35,7 +35,7 @@ if (NOT EXISTS "${_link}")
 endif()
 
 # Tests should run from the linked path. Collection must still succeed, without
-# loading the conftest file from the parent of the resolved path.
+# collecting the 'test_incorrect.py' file from the parent of the resolved path.
 pytest_discover_tests(
     TestWorkingDirectory.Link.Simple
     WORKING_DIRECTORY "${_link}/subdir"
