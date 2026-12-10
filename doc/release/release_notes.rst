@@ -4,7 +4,8 @@
 Release Notes
 *************
 
-.. release:: Upcoming
+.. release:: 1.6.2
+    :date: 2026-12-10
 
     .. change:: fixed
 
